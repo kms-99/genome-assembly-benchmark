@@ -1,0 +1,3 @@
+3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+Linux-6.18.57-x86_64-with-glibc2.41
+Single run per input and method. 5 s child-process timeout includes launch; completed assembly_ms excludes launch.

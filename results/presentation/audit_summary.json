@@ -1,0 +1,18 @@
+{
+  "repeat_spades_outputs_verified": 70,
+  "coverage_spades_outputs_verified": 118,
+  "repeat_identical_normalized_contig_multisets": 35,
+  "coverage_valid_pairs": 59,
+  "coverage_identical_normalized_contig_multisets": 48,
+  "distinct_missing_kmer_counts_verified": 225,
+  "byte_identical_20x_input_pairs": 15,
+  "archived_log_index_rows": 220,
+  "histogram_error_rows": 32,
+  "coverage_error_counts": {
+    "5": 24,
+    "10": 8,
+    "15": 0,
+    "20": 0,
+    "40": 0
+  }
+}

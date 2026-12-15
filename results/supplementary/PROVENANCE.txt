@@ -1,0 +1,12 @@
+D-2 Q&A supplementary evidence (new execution, 2026-12-06)
+Requires original genome_project_all.zip, Python 3.13.5 (tested), pandas.
+Extract original archive; copy qa_check.py and qa_errors.py into genome_project/ next to baseline.py, benchmark.py, spades_comparison.py. Run from that directory:
+  PYTHONHASHSEED=0 python qa_check.py
+  PYTHONHASHSEED=0 python qa_errors.py
+Outputs go to qa_evidence/. Original input FASTA and archive outputs are not modified.
+C2: original 75 coverage_run inputs, Greedy default min_overlap=20, exact forward match. Aggregate success counts also checked with PYTHONHASHSEED 1 and 2; unchanged.
+C3: only 20 original failure cases (repeats 60/80/120/150; 5 seeds). Team DBG55 rerun, SPAdes outputs archived. Full contig exact substring matches, including reverse complement. Unique match coverage counts union of positions supported by uniquely placed full-length exact contigs. All-match coverage unions all exact placements, including ambiguous repeat placements; neither is an alignment-based completeness or correctness score. No double-count of reference positions. Unmatched contig portions not counted; no assertion they are entirely wrong.
+C1: 1000bp, fixed nominal 20x, 4 repeat copies, 5 seeds per repeat 60/80/120, read lengths 50/80/100/125/200, counts 400/250/200/160/100. Generate reads with original function (forced endpoint reads). Fixed Greedy min_overlap=20, DBG k31. Exact forward match.
+D1: same original 35 repeat inputs at 20x, DBG k29/30/31/55/61/71/77/81/91; diagnostics from original benchmark.py. k30 valid for team implementation, not SPAdes.
+A4: archived 15 clean inputs repeats 0/40/60 at 20x, five seeds each. Nested independent per-base substitution plans (seed 9000+reference seed), same read starts and order for all error rates and algorithms, no insertion/deletion; error rates are nominal. Greedy min_overlap=20, DBG31/55 min_count=1, no correction. Exact forward match. No runtime measured in new experiments.
+SPAdes binary not installed in current runtime; no new SPAdes execution. Archived version record: 3.15.5. No real-read run. No statistical significance claim. New results are not original presentation results.
