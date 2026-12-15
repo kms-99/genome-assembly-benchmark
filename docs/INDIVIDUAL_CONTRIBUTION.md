@@ -8,20 +8,20 @@
 
 ## My contribution
 
-This is my individual submission based on our team project. According to my own account of the division of work, I led the substantive project work across the research, implementation, experimental, presentation-preparation and documentation stages. I acknowledge 최우영's contribution to recording/narrating the presentation. I do not assign or evaluate the other team members' work beyond what I can confirm. The original presentation and shared experimental artifacts remain attributed to Team D-2.
+This document summarizes my technical contributions and learning experience in the Genome Assembly project. The original presentation and shared experimental artifacts are attributed to Team D-2.
 
-| Area | Work I led | Evidence available in this repository |
+| Area | Technical contributions | Evidence available in this repository |
 |---|---|---|
 | Problem formulation | Framed assembly as a comparison of scalability, repeat ambiguity, and the effect of multi-k processing | [Research questions](../README.md#1-problem-why-short-reads-are-hard-to-assemble), [research history](PROJECT_HISTORY.md) |
 | Algorithm study and implementation | Developed and refined the Python overlap and distinct-edge DBG workflow with AI assistance; distinguished full permutation enumeration from Greedy merging | [baseline.py](../experiments/baseline.py), [benchmark.py](../experiments/benchmark.py) |
 | Controlled experimental design | Chose input sizes, repeat lengths, fixed read lengths, k values, seeds and coverage controls; organized comparable datasets | [Presentation measurements](../results/presentation/), [matched FASTA](../results/presentation/matched_fasta.zip) |
 | Published-method investigation | Studied SPAdes multi-k rationale and prepared the fixed versus multi-k experimental workflow; investigated the recorded Ubuntu runs and their results | [SPAdes comparison](../experiments/spades_comparison.py), [coverage experiment](../experiments/spades_coverage.py), [version record](../results/presentation/spades_version.txt) |
 | Failure analysis | Interpreted connected-but-branched graphs, missing k-mers, fragmentation and incomplete SPAdes executions; preserved both exact and run-status denominators | [repeat.csv](../results/presentation/repeat.csv), [spades_coverage.csv](../results/presentation/spades_coverage.csv), [audit summary](../results/presentation/audit_summary.json) |
-| Communication | Led the preparation of the research narrative, visualizations, presentation materials and discussion answers | [Presentation video](https://www.youtube.com/watch?v=PXLe-Oj0Bms), [figures](../figures/), [Q&A](QA.md) |
+| Communication | Prepared the research narrative, visualizations, presentation materials and discussion answers | [Presentation video](https://www.youtube.com/watch?v=PXLe-Oj0Bms), [figures](../figures/), [Q&A](QA.md) |
 | Follow-up investigation | Organized responses to peer and instructor feedback, supported by AI-assisted new Python experiments and literature review | [Supplementary evidence](../results/supplementary/), [QA scripts](../experiments/qa_check.py), [substitution experiment](../experiments/qa_errors.py) |
 | Individual documentation | Structured the technical blog, explained deductions and trade-offs, and included reproducibility and audit instructions with AI assistance | [README](../README.md), [reproducibility guide](REPRODUCIBILITY.md), [artifact audit](../experiments/audit_evidence.py) |
 
-This table describes my role, not a forensic attribution of each line of code. The archived logs establish execution conditions and software versions, not the identity of the person who typed each command. The source files and presentation are shared project evidence. Generative AI was used to support development, literature discovery, analysis, presentation preparation, and documentation; I distinguish its assistance from the original student-executed external assembler experiments and the later supplementary analyses.
+The source files and presentation are shared project evidence. Generative AI was used to support development, literature discovery, analysis, presentation preparation, and documentation; the original student-executed external assembler experiments are distinct from the later AI-assisted supplementary analyses.
 
 ## My technical reflection
 

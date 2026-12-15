@@ -6,9 +6,9 @@ DCCS 309 · Algorithms · Team D-2 · Korea University Sejong Campus
 
 **Individual submission — 국민성 (Team D-2)**
 
-Original project team: 국민성, 김영도, 최우영. This repository is my individual technical write-up of the shared course project, not a claim of sole authorship of the team presentation.
+Original project team: 국민성, 김영도, 최우영. This repository is an individual technical write-up of the shared Team D-2 course project.
 
-**My role:** I led the substantive research and technical workflow, including problem formulation, algorithm implementation and refinement with AI assistance, experiment design, benchmarking, SPAdes workflow, result interpretation, presentation preparation, and post-presentation Q&A. 최우영 contributed to the presentation recording/narration. These contribution details are my own account; see [Individual contribution and reflection](docs/INDIVIDUAL_CONTRIBUTION.md) for scope and evidence.
+This write-up documents the research process, algorithm design, experimental results, computational trade-offs, and lessons learned. See [technical contributions and reflection](docs/INDIVIDUAL_CONTRIBUTION.md) for further details.
 
 [![Presentation video](https://img.shields.io/badge/YouTube-Presentation-red?logo=youtube)](https://www.youtube.com/watch?v=PXLe-Oj0Bms)
 ![Python](https://img.shields.io/badge/Python-3.13-blue) ![SPAdes](https://img.shields.io/badge/SPAdes-3.15.5-informational)
@@ -34,7 +34,7 @@ Original project team: 국민성, 김영도, 최우영. This repository is my in
 
 - [Problem](#1-problem-why-short-reads-are-hard-to-assemble)
 - [Solutions](#2-solutions-from-overlap-search-to-multi-k-graphs)
-- [My contribution and research process](#research-process-and-individual-contribution)
+- [Research process and technical reflection](#research-process-and-individual-contribution)
 - [Experimental design](#3-experimental-design)
 - [Results and deductions](#4-results-and-logical-deductions)
 - [Trade-offs](#5-trade-offs-and-decision-guide)
@@ -65,7 +65,7 @@ For example, suppose two different genomic regions have the form `A — R — B`
 
 ### Research process and individual contribution
 
-My workflow began with a straightforward comparison of overlap-based and graph-based assembly. The preliminary experiment suggested a large speed advantage for DBG, but it did not test whether that advantage survived more difficult repeat structures. I therefore expanded the benchmark, introduced controlled repeats, and measured graph structure to separate missing evidence from ambiguous evidence. The results motivated an experiment with a published assembler rather than another unvalidated custom heuristic. When the first SPAdes comparison produced identical output, I used a coverage sweep to investigate the conditions under which multi-k actually helps. The final step was to examine peer questions through additional Python experiments and literature review.
+The project began with a straightforward comparison of overlap-based and graph-based assembly. The preliminary experiment suggested a large speed advantage for DBG, but did not test whether that advantage survived more difficult repeat structures. The benchmark was therefore expanded with controlled repeats and graph diagnostics to distinguish missing evidence from ambiguous evidence. These results motivated an experiment with a published assembler rather than another unvalidated custom heuristic. When the first SPAdes comparison produced identical output, a coverage sweep investigated the conditions under which multi-k helps. The final step examined peer questions through additional Python experiments and literature review.
 
 This progression matters: each new experiment responds to an observed limitation of the previous one, rather than assuming a preferred method will win. See the [chronological research record](docs/PROJECT_HISTORY.md) and [individual contribution and reflection](docs/INDIVIDUAL_CONTRIBUTION.md).
 
@@ -352,7 +352,7 @@ python experiments/audit_evidence.py
 
 The figures can be regenerated without SPAdes. To repeat the external assembler experiment, install SPAdes 3.15.5 separately on Linux/WSL and verify `spades.py --version`. See [reproducibility instructions](docs/REPRODUCIBILITY.md) for run commands, data extraction, separate output paths and known limitations.
 
-**Attribution and AI disclosure:** This is an individual submission based on a shared course project. The author led the substantive research and technical workflow as described above. The recorded presentation includes a team member’s narration contribution. Generative AI supported literature discovery, implementation and debugging, experiment scripting/analysis, slide preparation, and documentation. The original student-executed SPAdes runs on Ubuntu are distinct from later AI-assisted Python analyses and the current artifact audit. I do not claim that AI-assisted code or analysis was independently produced without assistance. No project license is assigned pending the contributors’ consent. See [contribution statement](docs/INDIVIDUAL_CONTRIBUTION.md).
+**Attribution and AI disclosure:** This is an individual submission based on a shared course project. Generative AI supported literature discovery, implementation and debugging, experiment scripting/analysis, slide preparation, and documentation. The original student-executed SPAdes runs on Ubuntu are distinct from later AI-assisted Python analyses and the current artifact audit. I do not claim that AI-assisted code or analysis was independently produced without assistance. No project license is assigned pending the contributors’ consent. See [contribution statement](docs/INDIVIDUAL_CONTRIBUTION.md).
 
 ## 9. References
 
