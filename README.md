@@ -2,7 +2,7 @@
 
 **Why the fastest genome assembler is not always the most accurate: a controlled study of overlap, graph, and multi-k methods.**
 
-DCCS 309 · Algorithms · Team D-2 · Korea University Sejong Campus
+DCSS 309 · Algorithms · Team D-2 · Korea University Sejong Campus
 
 **Individual submission — 국민성 (Team D-2)**
 
